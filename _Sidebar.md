@@ -20,6 +20,7 @@
   - [Adding Radial Submenus](Adding-Radial-Submenus)
   - [Adding Custom Submenus](Adding-Custom-Submenus)
   - [Adding a Center Button](Adding-a-Center-Button)
+  - [The Meter SubMenu](The-Meter-SubMenu)
 - [Scenarios & Use Cases](Scenarios-&-Use-Cases)
   - [Seamless Background](Scenarios-&-Use-Cases#seamless-background)
   - [Access Keys](Scenarios-&-Use-Cases#access-keys)
