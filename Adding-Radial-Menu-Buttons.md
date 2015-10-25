@@ -1,4 +1,3 @@
-### Adding Radial Menu Buttons
 Now that you have a control like the one above, buttons are added by adding instances of `RadialMenuButton` to the `Buttons` property of your radial menu.
 
 ```c#
