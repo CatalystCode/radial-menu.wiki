@@ -7,7 +7,7 @@
       - [Methods: Access Keys](Adding-the-Contro#methods-access-keys)
   - [Adding Radial Menu Buttons](Adding-Radial-Menu-Buttons)
       - [Properties: Label & Icon](Adding-Radial-Menu-Buttons#properties-label-&-icon)
-      - [Properties: Colors & Thickness](Adding-Radial-Menu-Buttons#properties-colors-&-thickness)
+      - [Properties: Colors & Thickness](Adding-Radial-Menu-Buttons#properties-colors--thickness)
       - [Properties: Value, Type & Submenus](Adding-Radial-Menu-Buttons#properties-value-type-&-submenus)
       - [Properties: Events](Adding-Radial-Menu-Buttons#properties-events)
       - [Events](Adding-Radial-Menu-Buttons#events-1)
