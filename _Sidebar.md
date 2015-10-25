@@ -1,5 +1,5 @@
 - [Usage](#usage)
-  - [Adding the Control](#adding-the-control)
+  - [Adding the Control](Adding-the-Control)
       - [Properties: Basics](#properties-basics)
       - [Properties: Colors](#properties-colors)
       - [Events](#events)
