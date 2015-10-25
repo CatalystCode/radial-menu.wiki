@@ -1,4 +1,3 @@
-### Adding the Control
 You can instantiate the control either using XAML or in code-behind.
 
 ```c#
