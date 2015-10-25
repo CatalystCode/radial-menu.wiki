@@ -1,0 +1,1 @@
+The center button is the little round button in the middle of your radial menu. Here's the good news: You're just dealing with a normal XAML Button that has been styled to be round. It is otherwise a normal, boring, button. It can be added to a `RadialMenu` by setting its `CenterButton` property.
