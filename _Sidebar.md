@@ -1,11 +1,11 @@
-- [Usage](#usage)
+- Usage
   - [Adding the Control](Adding-the-Control)
       - [Properties: Basics](Adding-the-Contro#properties-basics)
       - [Properties: Colors](Adding-the-Contro#properties-colors)
       - [Events](Adding-the-Contro#events)
       - [Methods: Change Menu](Adding-the-Contro#methods-change-menu)
       - [Methods: Access Keys](Adding-the-Contro#methods-access-keys)
-  - [Adding Radial Menu Buttons](#adding-radial-menu-buttons)
+  - [Adding Radial Menu Buttons](Adding-Radial-Menu-Buttons#adding-radial-menu-buttons)
       - [Properties: Label & Icon](#properties-label-&-icon)
       - [Properties: Colors & Thickness](#properties-colors-&-thickness)
       - [Properties: Value, Type & Submenus](#properties-value-type-&-submenus)
