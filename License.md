@@ -1,0 +1,1 @@
+Copyright (C) 2015 Microsoft, licensed MIT. Please check LICENSE for details.
