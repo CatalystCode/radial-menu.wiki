@@ -3,12 +3,12 @@ Now that you have a control like the one above, buttons are added by adding inst
 ```c#
 <Page xmlns:rm="using:RadialMenuControl.UserControl" xmlns:rmb="using:RadialMenuControl.Components">
     <rm:RadialMenu x:Name="MyRadialMenu" Diameter="300" StartAngle="-22.5" OuterArcThickness="20" CenterButtonBorder="Black" CenterButtonIcon="&#x1f369;">
-        <RadialMenu.Buttons>
+        <rm:RadialMenu.Buttons>
             <rmb:RadialMenuButton x:Name="Eraser" Label="Eraser" Icon="" IconFontFamily="Segoe MDL2 Assets" Type="Radio" />
             <rmb:RadialMenuButton x:Name="Pen" Label="Pen" Icon="" IconFontFamily="Segoe MDL2 Assets" Type="Radio" />
             <rmb:RadialMenuButton x:Name="Party" Label="Party" Icon="" IconFontFamily="Segoe MDL2 Assets" Type="Simple" />
-        </RadialMenu.Buttons>
-    </RadialMenu>
+        </rm:RadialMenu.Buttons>
+    </rm:RadialMenu>
 </Page>
 ```
 
