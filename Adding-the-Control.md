@@ -2,7 +2,7 @@ You can instantiate the control either using XAML or in code-behind.
 
 ```c#
 <Page xmlns:rm="using:RadialMenuControl.UserControl" xmlns:rmb="using:RadialMenuControl.Components">
-    <rm:RadialMenu x:Name="MyRadialMenu" Diameter="300" StartAngle="-22.5" OuterArcThickness="20" CenterButtonBorder="Black" CenterButtonIcon="&#x1f369;">
+    <rm:RadialMenu x:Name="MyRadialMenu" Diameter="300" StartAngle="-22.5" OuterThickness="20" CenterButtonBorder="Black" CenterButtonIcon="&#x1f369;">
     // ...
     </RadialMenu>
 </Page>
